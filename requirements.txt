@@ -1,0 +1,4 @@
+PyQt5>=5.15.0
+matplotlib>=3.6.0
+numpy>=1.21.0
+automata-lib>=8.0.0
